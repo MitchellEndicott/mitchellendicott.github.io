@@ -311,7 +311,6 @@ Did you complete all your workouts this week? (Y/N): y</pre></div>
       gallery.querySelectorAll('.thumb').forEach(t=>t.setAttribute('aria-pressed',String(t===btn)));
     }));
   });
-  document.querySelectorAll('.thumb-groups').forEach(g=>g.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)g.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})})));
   document.querySelectorAll('[data-smart-gallery]').forEach(g=>{
     const main=g.querySelector('.gallery-main'), note=g.querySelector('.gallery-note');
     g.querySelectorAll('.smart-thumb').forEach(btn=>btn.addEventListener('click',()=>{
